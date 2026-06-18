@@ -1,2 +1,4 @@
-# my-digital-cookbook-lab6.md
-lab 6-Corrected author book from placeholders text collection
+# my-digital-cookbook-lab6
+
+## Welcome to my cooking journey:
+**Created by:** [ Serena Lim ]
